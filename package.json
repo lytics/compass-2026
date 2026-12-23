@@ -17,7 +17,8 @@
     "eslint-config-next": {
       "eslint": "$eslint"
     },
-    "domutils": "^4.1.0"
+    "domutils": "^4.1.0",
+    "uuid": "^11.1.1"
   },
   "dependencies": {
     "@contentstack/delivery-sdk": "^4.7.0",
